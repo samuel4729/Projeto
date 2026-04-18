@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://mafeu63f4ktv"]
+
+[ext_resource type="PackedScene" uid="uid://cy0wy5ce302cq" path="res://scenes/static_body_2d.tscn" id="1_eov6a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j2ka1"]
+size = Vector2(39, 30.5)
+
+[node name="Arvore" unique_id=348363426 instance=ExtResource("1_eov6a")]
+
+[node name="CollisionShape2D" parent="." index="0" unique_id=1689130273]
+position = Vector2(1.5, -12.25)
+shape = SubResource("RectangleShape2D_j2ka1")
+
+[node name="FcsbcObjects" parent="." index="1" unique_id=2111839609]
+position = Vector2(0, -68)
+scale = Vector2(1, 1.03125)
+region_rect = Rect2(192, 0, 128, 192)

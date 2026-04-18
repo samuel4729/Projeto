@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cy0wy5ce302cq"]
+
+[ext_resource type="Texture2D" uid="uid://dt0rl0ktkunx" path="res://assets/tiles/fcsbc_objects.png" id="1_3u8ya"]
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=348363426]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1689130273]
+
+[node name="FcsbcObjects" type="Sprite2D" parent="." unique_id=2111839609]
+texture = ExtResource("1_3u8ya")
+region_enabled = true
